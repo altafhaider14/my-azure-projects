@@ -21,4 +21,4 @@ I’ll build separate virtual networks for simulated production and development 
 - Prod has three subnets and Dev has one.
 - Both VM subnets have default outbound access disabled.
 
-[← Previous project — Windows Server 2025](../vmdev01/) · [Next project — Azure VNet Peering →](../vnet-peering/)
+[← Previous project — Windows Server 2025](../How%20to%20Deploy%20VM%20Windows%20Server%20in%20Azure%20Cloud/) · [Next project — Azure VNet Peering →](../vnet-peering/)
