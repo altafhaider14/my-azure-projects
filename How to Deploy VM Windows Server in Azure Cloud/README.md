@@ -4,7 +4,7 @@
 
 I deployed `VMDEV01` in UAE North and connected to it from my Windows PC using Remote Desktop. The diagram shows how a network security group on the VM’s network interface controls access.
 
-[Watch on YouTube](https://www.youtube.com/watch?v=cAg9qyG7gxc) · [Open PDF](./VMDEV01.pdf) · [Original Word document](./VMDEV01.docx) · [Architecture diagram](./architecture.png) · [ARM template](./azuredeploy.json)
+[Watch on YouTube](https://www.youtube.com/watch?v=cAg9qyG7gxc) · [View all 56 screenshots](./screenshots/) · [Open PDF](./VMDEV01.pdf) · [Original Word document](./VMDEV01.docx) · [Architecture diagram](./architecture.png) · [ARM template](./azuredeploy.json)
 
 > **RDP access**  
 > When following the original walkthrough, keep public inbound ports closed until you add a rule allowing TCP port `3389` only from your network’s public IPv4 address with `/32`. Use the VM’s public IP as the destination in Remote Desktop.
