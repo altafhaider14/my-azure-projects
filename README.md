@@ -1,10 +1,15 @@
-# my-azure-projects
-A collection of my hands-on Microsoft Azure cloud projects covering infrastructure, networking, security, and administration, with step-by-step documentation, architecture diagrams, and video tutorials.
+# My Azure Projects
 
-## Windows Server 2025 VM deployment in Azure
+Hi, I’m **Md Altaf Haider**. I have 8+ years of experience in IT infrastructure, including Windows Server and Microsoft Azure. I use these labs to document how I build cloud environments and test who can access them.
 
-[Open PDF](./vmdev01/VMDEV01.pdf) · [Original Word document](./vmdev01/VMDEV01.docx) · [Watch on YouTube](https://www.youtube.com/watch?v=cAg9qyG7gxc)
+**Microsoft certifications**  
+Azure Fundamentals (AZ-900) · Azure Administrator Associate (AZ-104)
 
-![Page 1 of 2. Azure deployment diagram, VM configuration, Remote Desktop settings and OS disk.](./vmdev01/page-1.png)
+## Projects
 
-![Page 2 of 2. Networking, management, monitoring, resource tags, Remote Desktop sign-in and cleanup.](./vmdev01/page-2.png)
+| No. | Project | What the lab covers | Status |
+| :-- | :-- | :-- | :-- |
+| 01 | [Windows Server 2025 VM Deployment](./vmdev01/) | Deploy a VM in UAE North and restrict Remote Desktop access to one public IP. | Completed |
+| 02 | [Azure VNet and Subnet Configuration](./vnet-subnets/) | Plan separate address ranges for Prod and Dev and reserve space for Azure Firewall. | Planned |
+| 03 | [Azure VNet Peering](./vnet-peering/) | Connect two private VMs and test which one can start an SSH session. | Planned |
+| 04 | [Azure Firewall and Route Tables](./azure-firewall-routing/) | Control website access from each subnet and verify the decisions in firewall logs. | Planned |
